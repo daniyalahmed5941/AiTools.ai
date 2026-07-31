@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AiTools.ai - Free AI Tools Directory & Learning Platform</title>
+    <!-- Favicon Logo -->
+    <link rel="icon" type="image/jpeg" href="logo.jpg">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%232563eb%22/><text x=%2250%%22 y=%2250%%22 dominant-baseline=%22central%22 text-anchor=%22middle%22 font-size=%2250%22 font-family=%22sans-serif%22 font-weight=%22bold%22 fill=%22white%22>Ai</text></svg>">
+</head>
+<body>
+
+    <!-- Header Navigation Bar -->
+    <header class="navbar">
+
+        <div class="nav-container">
+            <div class="brand">
+                <img src="logo.jpg" alt="AiTools.ai Logo" class="site-logo" onerror="this.style.display='none'">
+                <span class="brand-name">AiTools<span class="dot-ai">.ai</span></span>
+            </div>
+            
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Navigation">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#tools" class="active">AI Tools</a>
+                <a href="#business">AI for Business</a>
+                <a href="#courses" class="nav-badge-container">AI Courses <span class="badge">FREE</span></a>
+                <a href="#newsletter">Newsletter</a>
+                <a href="#categories">Categories</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="icon-btn" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+                <a href="#submit" class="btn btn-white">Submit Free Tool</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-content">
+            <div class="hero-tag"><i class="fa-solid fa-sparkles"></i> 100% Free AI Discovery Platform</div>
+            <h1>Discover & Master The Best<br>Free AI Tools In One Place</h1>
+            <p>Explore thousands of curated AI applications, free courses, and workflow tools.</p>
+            <div class="hero-buttons">
+                <a href="#tools" class="btn btn-white btn-lg">Explore Free Tools</a>
+                <a href="#courses" class="btn btn-outline-white btn-lg">View Free Courses</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content Layout (Sidebar + Tools Grid) -->
+    <section class="main-directory" id="tools">
+        <div class="container directory-layout">
+            
+            <!-- Left Sidebar Categories -->
+            <aside class="sidebar">
+                <h3>Most Popular Categories</h3>
+                <ul class="category-list" id="categoryList">
+                    <li class="active" data-cat="all"><i class="fa-solid fa-border-all"></i> All Categories</li>
+                    <li data-cat="chatbots"><i class="fa-regular fa-comments"></i> AI Chatbots</li>
+                    <li data-cat="writing"><i class="fa-solid fa-pen-nib"></i> Writing & Generators</li>
+                    <li data-cat="image"><i class="fa-solid fa-image"></i> Image & Art Tools</li>
+                    <li data-cat="code"><i class="fa-solid fa-code"></i> AI Code Assistants</li>
+                    <li data-cat="video"><i class="fa-solid fa-video"></i> Video Generators</li>
+                    <li data-cat="business"><i class="fa-solid fa-briefcase"></i> AI Business Tools</li>
+                    <li data-cat="automation"><i class="fa-solid fa-diagram-project"></i> Workflow Automation</li>
+                    <li data-cat="audio"><i class="fa-solid fa-music"></i> Audio & Voice AI</li>
+                    <li data-cat="support"><i class="fa-solid fa-headset"></i> Customer Support</li>
+                </ul>
+            </aside>
+
+            <!-- Main Interactive Content Area -->
+            <main class="content-area">
+                
+                <!-- Navigation Tabs -->
+                <div class="tabs-header">
+                    <button class="tab-btn active" data-tab="popular"><i class="fa-solid fa-fire"></i> Popular Tools</button>
+                    <button class="tab-btn" data-tab="recent"><i class="fa-solid fa-clock-rotate-left"></i> Recently Added</button>
+                    <button class="tab-btn" data-tab="courses-tab"><i class="fa-solid fa-graduation-cap"></i> Free Courses</button>
+                </div>
+
+                <!-- Live Dynamic Search / Filter Bar -->
+                <div class="search-filter-box">
+                    <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                    <input type="text" id="toolSearchInput" placeholder="Search 40+ AI tools by name, tag, or keyword...">
+                </div>
+
+                <!-- Tools List Grid -->
+                <div class="tools-list" id="toolsList">
+                    <!-- Dynamic Tool Cards will render or filter here via JavaScript -->
+                </div>
+            </main>
+        </div>
+    </section>
+
+    <!-- Free AI Learning Courses Section -->
+    <section class="learning-section" id="courses">
+        <div class="container text-center">
+            <span class="pill-badge">• Completely Free • No Registration Fee</span>
+            <h2>Start Learning AI For Free With<br>Our <span>Featured Beginner Courses</span></h2>
+            <p class="subtitle">Step-by-step video lessons, prompt guides, and practical workflows.</p>
+            
+            <div class="rating-bar">
+                <span class="learners">New Launch</span>
+                <span class="stars"><i class="fa-regular fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-regular fa-star"></i></span>
+                <span class="score">0.0 / 5 (0 Reviews)</span>
+            </div>
+
+            <div class="courses-grid">
+                <div class="course-card">
+                    <div class="course-banner">
+                        <span class="tag-free">FREE</span>
+                        <span class="tag-lessons">16 LESSONS</span>
+                        <img src="https://picsum.photos/400/220?random=10" alt="AI Bootcamp">
+                    </div>
+                    <div class="course-body">
+                        <h3>14-DAY AI MASTERCLASS</h3>
+                        <p>Learn prompt engineering, workflow automation, and productivity tricks.</p>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-banner">
+                        <span class="tag-free">FREE</span>
+                        <span class="tag-lessons">18 LESSONS</span>
+                        <img src="https://picsum.photos/400/220?random=20" alt="Prompt Engineering">
+                    </div>
+                    <div class="course-body">
+                        <h3>PROMPTING LIKE A PRO</h3>
+                        <p>Discover exact prompt structures to get best results from ChatGPT & Claude.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="claim-btn-wrapper">
+                <a href="#courses" class="btn btn-primary btn-lg">Start Learning Free <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trending Categories Pills -->
+    <section class="trending-section">
+        <div class="container text-center">
+            <h2><i class="fa-solid fa-fire text-danger"></i> Explore Trending Categories</h2>
+            <p>Select any category below to discover top free AI applications instantly</p>
+            
+            <div class="trending-pills">
+                <span class="pill-item" data-cat="chatbots">AI Chatbots</span>
+                <span class="pill-item" data-cat="writing">Content Writing</span>
+                <span class="pill-item" data-cat="image">Image Generators</span>
+                <span class="pill-item" data-cat="video">Video Creation</span>
+                <span class="pill-item" data-cat="code">Coding Assistants</span>
+                <span class="pill-item" data-cat="automation">Workflow Automation</span>
+                <span class="pill-item" data-cat="audio">Voice Synthesis</span>
+                <span class="pill-item" data-cat="business">Business Intelligence</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Tools Categories Overview -->
+    <section class="categories-grid-section" id="categories">
+        <div class="container">
+            <div class="section-title text-center">
+                <h2>Browse By AI Tool Category</h2>
+                <p>Categorized directory for fast browsing</p>
+            </div>
+
+            <div class="cat-cards-grid">
+                <div class="cat-card" data-cat="image">
+                    <div class="icon-box"><i class="fa-solid fa-image"></i></div>
+                    <div>
+                        <h4>AI Image Tools</h4>
+                        <span>50+ Free Tools</span>
+                    </div>
+                </div>
+
+                <div class="cat-card" data-cat="business">
+                    <div class="icon-box"><i class="fa-solid fa-briefcase"></i></div>
+                    <div>
+                        <h4>AI Business Tools</h4>
+                        <span>60+ Free Tools</span>
+                    </div>
+                </div>
+
+                <div class="cat-card" data-cat="automation">
+                    <div class="icon-box"><i class="fa-solid fa-diagram-project"></i></div>
+                    <div>
+                        <h4>Automation Tools</h4>
+                        <span>40+ Free Tools</span>
+                    </div>
+                </div>
+
+                <div class="cat-card" data-cat="writing">
+                    <div class="icon-box"><i class="fa-solid fa-pen-nib"></i></div>
+                    <div>
+                        <h4>AI Writing Tools</h4>
+                        <span>55+ Free Tools</span>
+                    </div>
+                </div>
+
+                <div class="cat-card" data-cat="video">
+                    <div class="icon-box"><i class="fa-solid fa-video"></i></div>
+                    <div>
+                        <h4>AI Video Tools</h4>
+                        <span>35+ Free Tools</span>
+                    </div>
+                </div>
+
+                <div class="cat-card" data-cat="chatbots">
+                    <div class="icon-box"><i class="fa-regular fa-comments"></i></div>
+                    <div>
+                        <h4>AI Chatbots</h4>
+                        <span>30+ Free Tools</span>
+                    </div>
+                </div>
+
+                <div class="cat-card" data-cat="code">
+                    <div class="icon-box"><i class="fa-solid fa-code"></i></div>
+                    <div>
+                        <h4>AI Code Assistants</h4>
+                        <span>25+ Free Tools</span>
+                    </div>
+                </div>
+
+                <div class="cat-card" data-cat="audio">
+                    <div class="icon-box"><i class="fa-solid fa-music"></i></div>
+                    <div>
+                        <h4>AI Audio Generators</h4>
+                        <span>20+ Free Tools</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Platform Paragraph -->
+    <section class="seo-text-section">
+        <div class="container">
+            <h2>Welcome to AiTools.ai — Free AI Directory & Learning Hub</h2>
+            <p><strong>AiTools.ai</strong> is a completely free, open platform dedicated to helping creators, developers, students, and businesses discover the best artificial intelligence tools available today.</p>
+            <p>We curate free and freemium AI applications across every industry, including natural language processing, automated code generation, image creation, video editing, and workflow automation.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+   <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <!-- Brand Column -->
+            <div class="footer-brand">
+                <div class="brand">
+                    <img src="logo.jpg" alt="AiTools.ai Logo" class="site-logo" onerror="this.style.display='none'">
+                    <span class="brand-name white">AiTools<span class="dot-ai">.ai</span></span>
+                </div>
+                <p class="disclaimer">AiTools.ai is a 100% free directory for discovering cutting-edge AI tools, workflow resources, and learning materials globally.</p>
+            </div>
+
+            <!-- Quick Links Column -->
+            <div class="footer-links">
+                <div class="link-col">
+                    <h4>Top Categories</h4>
+                    <ul>
+                        <li><a href="#tools">AI Chatbots</a></li>
+                        <li><a href="#tools">Image Generators</a></li>
+                        <li><a href="#tools">Writing & Content</a></li>
+                        <li><a href="#tools">Video Creation</a></li>
+                        <li><a href="#tools">Code Assistants</a></li>
+                    </ul>
+                </div>
+
+                <div class="link-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#courses">Free AI Courses</a></li>
+                        <li><a href="#submit">Submit AI Tool</a></li>
+                        <li><a href="#categories">All Categories</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Us Column -->
+                <div class="link-col">
+                    <h4>Contact Us</h4>
+                    <ul class="contact-info">
+                        <li><i class="fa-solid fa-envelope"></i> <a href="mailto:daniyalahmed5941@gmail.com">daniyalahmed5941@gmail.com</a></li>
+                        <li><i class="fa-solid fa-globe"></i> <a href="https://github.com" target="_blank">github.com</a></li>
+                        <li><i class="fa-solid fa-headset"></i> Support: 24/7 Available</li>
+                    </ul>
+                </div>
+
+                <!-- Web Developer Column -->
+                <div class="link-col developer-col">
+                    <h4>Web Developer</h4>
+                    <div class="developer-card">
+                        <p class="dev-name"><strong>Daniyal Ahmed</strong></p>
+                        <p class="dev-role">Front-End Developer</p>
+                        <p class="dev-desc">Designed & Developed with modern HTML, CSS, and JavaScript.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container text-center">
+                <p>© 2026 AiTools.ai. Developed by Daniyal Ahmed. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
